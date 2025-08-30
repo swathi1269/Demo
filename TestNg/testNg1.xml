@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Sample Test suit">
+<test name="Login TC's">
+<classes>
+    <class name="test.Loan">
+        <methods><include name="mobileLoginHomeLoan"/></methods>
+        <methods><include name="browserHomeLoan"/></methods>
+        <methods><include name="appLoginHomeLoan"/></methods>
+    </class>
+</classes>
+</test>
+</suite>

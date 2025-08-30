@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="Login TC's">
+        <classes>
+            <class name="test.day1"/>
+            <class name="test.Loan">
+                <methods><exclude name="method1"/>
+                </methods>
+        </class>
+        </classes>
+    </test>
+
+    <test name="Login TC's second pack">
+        <classes>
+            <class name="test.Loan"/>
+            <class name="test.Login">
+                <methods>
+                    <exclude name="mobileLoginHomeLoan"/>
+                    <exclude name="browserHomeLoan"/>
+                    <exclude name="appLoginHomeLoan"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+</suite>

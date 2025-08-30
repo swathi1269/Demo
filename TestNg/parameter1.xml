@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Executing TestNg By using Parametrization">
+    <parameter name="URL" value="https://rahulshettyacademy.com/dropdownsPractise/"></parameter>
+    <test name="Flight Booking">
+      <classes>
+          <class name="selenium.FlightBooking">
+              <methods>
+                  <include name="Flight"/>
+              </methods>
+          </class>
+      </classes>
+    </test>
+    
+    <test name="Website Login">
+        <parameter name="url" value="https://rahulshettyacademy.com/locatorspractice/"></parameter>
+        <parameter name="username" value="swathiacharya92@gmail.com"></parameter>
+        <parameter name="password" value="rahulshettyacademy"></parameter>
+        <classes>
+            <class name="selenium.SiteLogin">
+            </class>
+            
+        </classes>
+    </test>
+</suite>

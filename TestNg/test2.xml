@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="Smoke Testing Test Cases">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="allTests.HomeLoan"/>
+            <class name="allTests.PersonalLoan"></class>
+            <class name="allTests.Login"></class>
+            <class name="allTests.LogOut"></class>
+        </classes>
+    </test>
+
+    <test name="Sanity Testing Test Cases">
+        <groups>
+            <run>
+                <include name="sanity"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="allTests.HomeLoan"/>
+            <class name="allTests.PersonalLoan"></class>
+            <class name="allTests.Login"></class>
+            <class name="allTests.LogOut"></class>
+        </classes>
+    </test>
+</suite>

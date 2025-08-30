@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Executing TestNg By using Parametrization">
+    <parameter name="URL" value="https://rahulshettyacademy.com/dropdownsPractise/"></parameter>
+    <test name="Sample Test">
+      <classes>
+          <class name="selenium.browseInitialization">
+              <methods>
+                  <include name="Launch"/>
+              </methods>
+          </class>
+      </classes>
+    </test>
+</suite>

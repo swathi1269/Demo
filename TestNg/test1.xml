@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="HomeLoanAllTestCases">
+        <classes>
+            <class name="allTests.HomeLoan">
+            </class>
+        </classes>
+    </test>
+
+    <test name="Smoke Testing pack: Excluding few TC">
+        <classes>
+            <class name="allTests.Loan">
+                <methods>
+                    <exclude name="HomeLoan"/>
+                    <exclude name="CarLoan"/>
+                    <exclude name="CreditLoan"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="Smoke Testing pack: Including few TC">
+        <classes>
+            <class name="allTests.Login">
+                <methods>
+                    <include name="HomeLoanLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="Smoke Regular Expression : include">
+        <classes>
+            <class name="allTests.PersonalLoan">
+                <methods>
+                    <include name="HDFC*"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Smoke Testing regularExpression : Exclude">
+        <classes>
+            <class name="allTests.PersonalLoan">
+                <methods>
+                    <exclude name="ICICIPL"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
